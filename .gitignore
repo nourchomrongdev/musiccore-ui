@@ -1,0 +1,53 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+**/*.jks
+**/*.keystore
+.dart_tool/
+build/
+**/build/
+node_modules/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Firebase CLI cache
+.firebase/
+
+# Test output
+coverage/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS metadata
+.DS_Store
+Thumbs.db
+# Java heap dumps
+*.hprof
+

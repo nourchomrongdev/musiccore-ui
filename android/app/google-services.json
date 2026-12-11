@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "415836501838",
+    "project_id": "rong-org",
+    "storage_bucket": "rong-org.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415836501838:android:2d84ca7039ff24f53ed01f",
+        "android_client_info": {
+          "package_name": "com.com.frontend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "415836501838-nf1ocme2ukblg3jpsq7u28dsdmo0e34u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.com.frontend",
+            "certificate_hash": "60b73e949535ba8ceba430be39505048c1912243"
+          }
+        },
+        {
+          "client_id": "415836501838-8n00ud8ln2paedujmf8ndrl8e0nlt628.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdzvkq3Ogt_1eKmyZqliqvLikel32FdV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "415836501838-8n00ud8ln2paedujmf8ndrl8e0nlt628.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

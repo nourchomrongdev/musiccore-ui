@@ -1,0 +1,31 @@
+class AppRoutes {
+  static const String splash = '/';
+  static const String login = '/login';
+  static const String register = '/register';
+  static const String username = '/username';
+  static const String forgetPassword = '/forget-password';
+  static const String verifyCode = '/verify-code';
+  static const String resetPassword = '/reset-password';
+  static const String home = '/home';
+  static const String upload = '/upload';
+  static const String uploadForm = '/upload/form';
+  static const String showAll = '/upload/show-all';
+  static const String albums = '/albums';
+  static const String albumForm = '/album/form';
+  static const String albumDetails = '/album/details';
+  static const String stationDetails = '/station/details';
+  static const String genres = '/genres';
+  static const String discovery = '/discovery';
+  static const String search = '/search';
+  static const String artistDetails = '/artist/details';
+  static const String player = '/player';
+  static const String profile = '/profile';
+  static const String editProfile = '/profile/edit';
+  static const String settings = '/settings';
+  static const String aboutUs = '/about-us';
+  static const String security = '/security';
+  static const String updatePassword = '/security/password';
+  static const String connectedSocials = '/security/socials';
+  static const String accountSecurity = '/security/account';
+  static const String recent = '/recent';
+}
